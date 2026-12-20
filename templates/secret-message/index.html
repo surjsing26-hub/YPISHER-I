@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111522">
+  <title>The Quiet Room | Local Message Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../static/consent.css">
+  <script defer src="../../static/consent.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-template="secret-message">
+  <header><span class="moon">☾</span> THE QUIET ROOM <span class="header-note">LOCAL MESSAGE DEMO</span></header>
+  <main>
+    <section class="mystery">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <p class="eyebrow">A note, meant for you</p>
+      <div class="envelope" aria-hidden="true"><div class="envelope-glow"></div><div class="envelope-icon">✉</div><span class="seal">?</span></div>
+      <h1 id="message-title">Something has been left for you</h1>
+      <p class="intro">The operator has prepared a message for this local demonstration.</p>
+      <button id="reveal-message" class="reveal-button">Open the message <span>↗</span></button>
+      <div id="message-content" class="message-content" hidden aria-live="polite"></div>
+      <p class="file-note" id="file-note">Message content is read from the operator's selected local file.</p>
+    </section>
+    <section class="consent-card">
+      <span class="eyebrow">OPTIONAL CAMERA TEST</span><h2>Your camera is not part of the message</h2>
+      <p>Nothing happens in the background. If you choose, your browser will ask permission after you click below. You will see a live preview and must press Capture image separately to save it.</p>
+      <p class="privacy-note">This local test stores only session consent choices and anonymous counts. It never saves IP addresses or device fingerprints.</p>
+      <div class="button-row"><button id="camera-start">I understand — request camera</button><button id="camera-decline" class="secondary">Decline camera access</button></div>
+      <video id="camera-preview" autoplay playsinline hidden></video>
+      <div class="button-row"><button id="camera-capture" hidden>Capture image</button><button id="camera-stop" class="secondary" hidden>Stop camera</button></div>
+      <p id="camera-status" role="status" aria-live="polite">Camera is off.</p>
+      <div class="device-tools"><h3>Optional device details</h3><button id="browser-info-button" class="secondary">Show browser and OS</button><button id="screen-info-button" class="secondary">Show screen size</button><p id="device-info" class="device-status" role="status"></p></div>
+    </section>
+  </main>
+  <footer>A fictional, independent message experience · no external services</footer>
+</body>
+</html>

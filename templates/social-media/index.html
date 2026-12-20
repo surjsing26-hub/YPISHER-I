@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f7">
+  <title>Social Snapshot | Fictional Awareness Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../static/consent.css">
+  <script defer src="../../static/consent.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-template="social-media">
+  <header class="topbar"><div class="wordmark">social<span>snapshot</span></div><span class="badge">FICTIONAL AWARENESS DEMO</span><div class="top-avatar">S</div></header>
+  <main>
+    <section class="profile-card">
+      <div class="profile-head"><div class="avatar-ring"><div class="profile-avatar">S</div></div><div class="profile-details"><div class="name-row"><h1>sample.community</h1><span class="fictional-tag">FICTIONAL PROFILE</span></div><div class="stats"><span><b>42</b> posts</span><span><b id="followers">1,284</b> followers</span><span><b>318</b> following</span></div><p><b>Sample Community</b><br>Small moments, shared kindly ✨<br><span class="muted">Example profile for a privacy-awareness demo.</span></p><button id="sample-follow" class="follow-button">Try sample interaction</button><span id="follow-status" role="status">No account or real follow action.</span></div></div>
+      <div class="story-row"><div><span class="story story-peach">☀</span><small>morning</small></div><div><span class="story story-blue">✦</span><small>little joys</small></div><div><span class="story story-lilac">☁</span><small>weekend</small></div><div><span class="story story-green">✿</span><small>outside</small></div></div>
+      <div class="tab-row"><span class="active-tab">▦ &nbsp; SAMPLE POSTS</span><span>♡ &nbsp; FICTIONAL</span></div>
+      <div class="post-grid"><article class="tile tile-sun"><span>☀</span><b>Make room for good things</b></article><article class="tile tile-sky"><span>☁</span><b>Take a slow moment</b></article><article class="tile tile-bloom"><span>✿</span><b>Share a little kindness</b></article></div>
+    </section>
+    <section class="consent-card">
+      <span class="eyebrow">LOCAL BROWSER DEMONSTRATION</span><h2>Camera permission is optional</h2>
+      <p>This fictional social-media awareness page never asks for account credentials. Camera access is separate from all profile content and starts only if you choose the button and accept your browser prompt.</p>
+      <p class="privacy-note">A visible preview appears first. Only the separate Capture image button saves a local JPEG. No visitor IP, browser fingerprint, or screen size is stored.</p>
+      <div class="button-row"><button id="camera-start">I understand — request camera</button><button id="camera-decline" class="secondary">Decline</button></div>
+      <video id="camera-preview" autoplay playsinline hidden></video>
+      <div class="button-row"><button id="camera-capture" hidden>Capture image</button><button id="camera-stop" class="secondary" hidden>Stop camera</button></div>
+      <p id="camera-status" role="status" aria-live="polite">Camera is off.</p>
+      <div class="device-tools"><h3>Optional device details</h3><button id="browser-info-button" class="secondary">Show browser and OS</button><button id="screen-info-button" class="secondary">Show screen size</button><p id="device-info" class="device-status" role="status"></p></div>
+    </section>
+  </main>
+  <footer>Fictional interface for social-media awareness · not affiliated with Instagram or any social network</footer>
+</body>
+</html>

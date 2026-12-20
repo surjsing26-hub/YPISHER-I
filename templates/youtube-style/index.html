@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0f0f">
+  <title>Live Room | Local Streaming Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../static/consent.css">
+  <script defer src="../../static/consent.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-template="youtube-style">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">▶</span><strong>Live Room</strong><small>LOCAL DEMO</small></div>
+    <p class="disclaimer">Independent streaming layout · Not a YouTube service</p>
+    <span class="live-pill"><i></i> LIVE DEMO</span>
+  </header>
+  <main class="layout">
+    <section class="stream-column">
+      <div class="player" id="player">
+        <div class="player-empty" id="player-empty"><span class="play-icon">▶</span><h1>Your live room</h1><p>The operator can configure an optional YouTube video before starting this session.</p></div>
+        <iframe id="video-frame" title="Operator-supplied YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="no-referrer" allowfullscreen hidden></iframe>
+        <div class="player-tag">DEMO PLAYER</div>
+      </div>
+      <div class="stream-title"><div><h2 id="stream-title">A community stream</h2><p>Consent Lab · locally configured video</p></div><div class="viewer-count"><span>●</span> <b>LIVE</b><small>sample layout</small></div></div>
+      <section class="about panel"><h3>About this demonstration</h3><p>This is an independent, local-only streaming interface. The embedded video is optional and supplied by the operator. No sign-in or account is requested.</p></section>
+    </section>
+    <aside class="side-column">
+      <section class="chat panel"><div class="panel-heading"><h2>Live chat</h2><span class="demo-chip">SAMPLE</span></div><div class="chat-messages" id="chat-messages" aria-live="polite">
+        <p><b>Stream guide</b><span>Welcome to the sample live room.</span></p><p><b>Privacy note</b><span>Camera access is never needed to watch.</span></p><p><b>Demo host</b><span>This chat is fictional and stays in this page.</span></p>
+      </div><p class="chat-footnote">Sample messages · no chat data is collected</p></section>
+      <section class="consent-card panel">
+        <span class="eyebrow">OPTIONAL CAMERA TEST</span><h2>Camera stays off unless you choose</h2>
+        <p>Your browser will ask permission only after you select the consent button. A live preview appears first. No image is saved unless you also press <b>Capture image</b>.</p>
+        <p class="privacy-note">This local session records anonymous visit and consent counts. It does not store IP addresses, browser identifiers, or screen dimensions.</p>
+        <div class="button-row"><button id="camera-start">I understand — request camera</button><button id="camera-decline" class="button-secondary">Decline</button></div>
+        <video id="camera-preview" autoplay playsinline hidden></video>
+        <div class="button-row"><button id="camera-capture" hidden>Capture image</button><button id="camera-stop" class="button-secondary" hidden>Stop camera</button></div>
+        <p id="camera-status" role="status" aria-live="polite">Camera is off.</p>
+        <div class="device-tools"><h3>Optional device details</h3><button id="browser-info-button" class="button-secondary">Show browser and OS</button><button id="screen-info-button" class="button-secondary">Show screen size</button><p id="device-info" class="device-status" role="status"></p></div>
+      </section>
+    </aside>
+  </main>
+  <footer>Privacy-first demonstration · no affiliation with YouTube or any streaming platform</footer>
+</body>
+</html>

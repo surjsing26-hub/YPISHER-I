@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Birthday Wish | Local Celebration Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../static/consent.css">
+  <script defer src="../../static/consent.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-template="birthday">
+  <header><span class="header-mark">✦</span> Birthday Wish <span class="local-tag">LOCAL DEMO</span></header>
+  <main>
+    <section class="celebration">
+      <div class="balloon balloon-one"></div><div class="balloon balloon-two"></div><div class="balloon balloon-three"></div><div class="balloon balloon-four"></div>
+      <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+      <p class="overline">A little celebration, just for</p>
+      <h1 id="recipient-name">Friend</h1>
+      <p class="wish-line">Wishing you a day full of joy, laughter, and all your favorite things.</p>
+      <div class="cake-wrap"><div class="flames"><i></i><i></i><i></i></div><div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div><div class="plate"></div><span class="cake-emoji" aria-hidden="true">🎂</span></div>
+      <div class="celebration-actions"><button id="confetti-button">🎉 Celebrate</button><button id="music-button" class="music-button" aria-pressed="false">♫ Play gentle music</button></div>
+      <p class="music-note">Music is generated in this page and starts only when you press play.</p>
+    </section>
+    <section class="privacy-card">
+      <div class="card-icon">📷</div><h2>Optional birthday selfie</h2>
+      <p>The camera is off by default. If you choose, your browser will ask permission and show a live preview. Saving a photo requires a separate press of <b>Capture image</b>.</p>
+      <p class="privacy-note">This local demo records only anonymous visit and consent counts. No IP, browser identifier, or screen size is stored.</p>
+      <div class="button-row"><button id="camera-start">I understand — request camera</button><button id="camera-decline" class="secondary">Decline</button></div>
+      <video id="camera-preview" autoplay playsinline hidden></video>
+      <div class="button-row"><button id="camera-capture" hidden>Capture image</button><button id="camera-stop" class="secondary" hidden>Stop camera</button></div>
+      <p id="camera-status" role="status" aria-live="polite">Camera is off.</p>
+      <div class="device-tools"><h3>Optional device details</h3><button id="browser-info-button" class="secondary">Show browser and OS</button><button id="screen-info-button" class="secondary">Show screen size</button><p id="device-info" class="device-status" role="status"></p></div>
+    </section>
+  </main>
+  <div id="confetti-layer" aria-hidden="true"></div>
+  <footer>A personalized, independent birthday demo · no third-party service affiliation</footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Orbit Assistant | Offline Chat Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../static/consent.css">
+  <script defer src="../../static/consent.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-template="ai-chat">
+  <header><div class="brand"><span>✳</span> orbit</div><span class="offline">● OFFLINE SAMPLE</span><button id="clear-chat" class="clear-button" type="button">Clear chat</button></header>
+  <main>
+    <aside class="history-panel"><p class="side-label">THIS PAGE</p><div class="history-active"><span>◷</span> Current conversation</div><p class="history-note">Chat stays in this browser tab and is never sent to a service.</p><div class="sample-card"><b>Try asking</b><button class="prompt-suggestion">What can you do?</button><button class="prompt-suggestion">Tell me something kind</button></div></aside>
+    <section class="chat-area">
+      <div class="chat-heading"><div class="bot-avatar">✳</div><div><h1>Hi, I'm Orbit</h1><p>A friendly offline sample assistant</p></div></div>
+      <div id="chat-log" class="chat-log" aria-live="polite" aria-label="Conversation history"><div class="message assistant"><span class="message-avatar">✳</span><div class="bubble"><p>Hello! I'm a fictional chatbot. Ask me something and I'll give a sample reply. Your messages stay on this page.</p><time>Just now</time></div></div></div>
+      <div id="typing-indicator" class="typing-indicator" hidden aria-label="Assistant is typing"><span></span><span></span><span></span><small>Orbit is typing…</small></div>
+      <form id="chat-form" class="composer"><label class="sr-only" for="message">Message Orbit</label><textarea id="message" rows="1" maxlength="500" placeholder="Message the offline demo…" required></textarea><button type="submit" id="send-message" aria-label="Send message">↑</button></form>
+      <p class="chat-disclaimer">Sample replies only · no AI service, account, or network conversation</p>
+    </section>
+    <aside class="consent-panel">
+      <div class="camera-icon">◉</div><p class="side-label">OPTIONAL CAMERA TEST</p><h2>Camera stays off</h2>
+      <p>The camera feature is unrelated to chat. Request permission only if you explicitly choose below. Your browser will show its normal prompt.</p>
+      <p class="privacy-note">A live preview appears first. Only pressing Capture image saves a JPEG locally. No IP, chat text, browser fingerprint, or screen size is stored.</p>
+      <div class="button-row"><button id="camera-start">I understand — request camera</button><button id="camera-decline" class="secondary">Decline</button></div>
+      <video id="camera-preview" autoplay playsinline hidden></video>
+      <div class="button-row"><button id="camera-capture" hidden>Capture image</button><button id="camera-stop" class="secondary" hidden>Stop camera</button></div>
+      <p id="camera-status" role="status" aria-live="polite">Camera is off.</p>
+      <div class="device-tools"><h3>Optional device details</h3><button id="browser-info-button" class="secondary">Show browser and OS</button><button id="screen-info-button" class="secondary">Show screen size</button><p id="device-info" class="device-status" role="status"></p></div>
+    </aside>
+  </main>
+  <footer>Orbit is a fictional local interface · no messages are saved to the server</footer>
+</body>
+</html>

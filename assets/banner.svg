@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Local Consent Lab — Native Linux Terminal</title>
+  <desc id="description">Neon green and cyan eye emblem on a dark terminal grid, with an explicit-consent and loopback-only privacy notice.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#153033" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="#050b0d"/>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#grid)" stroke="#18776d" stroke-width="2"/>
+  <g transform="translate(158 150)" fill="none" filter="url(#glow)">
+    <circle r="58" stroke="#11dff0" stroke-width="3"/>
+    <circle r="66" stroke="#36f58c" stroke-width="3" stroke-dasharray="166 249" transform="rotate(-32)"/>
+    <circle r="17" stroke="#36f58c" stroke-width="4"/>
+    <circle r="6" fill="#36f58c"/>
+  </g>
+  <g font-family="DejaVu Sans Mono,monospace">
+    <text x="265" y="115" fill="#36f58c" font-size="44" font-weight="700" letter-spacing="1">LOCAL CONSENT LAB</text>
+    <text x="267" y="158" fill="#11dff0" font-size="18" font-weight="700" letter-spacing="2">NATIVE LINUX TERMINAL EDITION</text>
+    <text x="267" y="208" fill="#91aca9" font-size="13" letter-spacing="1">LOOPBACK-ONLY  /  EXPLICIT CAMERA CONSENT  /  NO PUBLIC TUNNELS</text>
+  </g>
+  <path d="M265 238H890" stroke="#11dff0" stroke-width="2"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "port": 8765,
+  "template": "youtube-style",
+  "storage_dir": "C:\\Users\\savit\\Downloads\\New folder\\data",
+  "privacy": {
+    "bind_address": "127.0.0.1",
+    "camera": "explicit user click and browser permission required",
+    "analytics": "anonymous local event counts only",
+    "visitor_ip_logging": false,
+    "public_tunnel": false
+  }
+}
