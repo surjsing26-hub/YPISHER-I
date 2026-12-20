@@ -33,7 +33,7 @@ Use the demos only with people who understand the test and agree to participate.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY
+git clone https://github.com/surjsing26-hub/YPISHER-I.git
 ```
 
 ### 2. Go to the **YPISHER.I** directory
